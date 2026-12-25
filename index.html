@@ -1,27 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FX9KEN9D47"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-FX9KEN9D47');
-  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Paula Cesare - Advogada Previdenciária em São Paulo</title>
-  <meta name="description" content="Advogada especializada em Direito Previdenciário em São Paulo. Aposentadoria por idade, tempo de contribuição, invalidez, revisão de benefícios e auxílio-doença. Consulta gratuita.">
-  <meta name="keywords" content="advogada previdenciária, direito previdenciário, aposentadoria, revisão de benefício, auxílio-doença, INSS, São Paulo, consulta gratuita">
+  <title>Paula Cesare, Direito Previdenciário e planejamento de aposentadoria</title>
+  <meta name="description" content="Advogada com atuação em Direito Previdenciário em São Paulo. Orientação jurídica sobre histórico de contribuições, regras previdenciárias e alternativas aplicáveis à sua situação.">
   <meta name="author" content="Paula Cesare de Oliveira">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://paulacesare.adv.br/">
 
-  <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Paula Cesare - Advogada Previdenciária">
-  <meta property="og:description" content="Especialista em aposentadoria e revisão de benefícios em São Paulo. Mais de 10 anos de experiência. Consulta gratuita.">
+  <meta property="og:title" content="Paula Cesare, Direito Previdenciário e planejamento de aposentadoria">
+  <meta property="og:description" content="Advogada com atuação em Direito Previdenciário em São Paulo. Informações sobre contribuições, regras previdenciárias e alternativas aplicáveis à sua situação.">
   <meta property="og:url" content="https://paulacesare.adv.br/">
   <meta property="og:image" content="https://paulacesare.adv.br/assets/Logo_Paula_Advogada.png">
   <meta property="og:locale" content="pt_BR">
@@ -29,13 +20,50 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Paula Cesare - Advogada Previdenciária">
-  <meta name="twitter:description" content="Especialista em aposentadoria e revisão de benefícios em São Paulo. Consulta gratuita.">
+  <meta name="twitter:title" content="Paula Cesare, Direito Previdenciário e planejamento de aposentadoria">
+  <meta name="twitter:description" content="Advogada com atuação em Direito Previdenciário em São Paulo.">
   <meta name="twitter:image" content="https://paulacesare.adv.br/assets/Logo_Paula_Advogada.png">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <link rel="stylesheet" href="style.css">
+
+  <!-- JSON-LD LegalService -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Paula Cesare Advocacia Previdenciária",
+    "description": "Advogada com atuação em Direito Previdenciário em São Paulo.",
+    "url": "https://paulacesare.adv.br",
+    "image": "https://paulacesare.adv.br/assets/Logo_Paula_Advogada.png",
+    "telephone": "+55-11-97114-6150",
+    "founder": {
+      "@type": "Person",
+      "name": "Paula Cesare de Oliveira",
+      "jobTitle": "Advogada",
+      "identifier": "OAB/SP 442.837"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Brasil"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  }
+  </script>
 </head>
 <body>
   <!-- Navegação -->
@@ -44,14 +72,14 @@
       <div class="nav-content">
         <div class="nav-logo">
             <a href="#">
-                <img src="assets/Logo_Paula_Advogada.png" alt="Paula Cesare Logo">
+                <img src="assets/Logo_Paula_Advogada.png" alt="Paula Cesare Advocacia Previdenciária">
                 Paula Cesare
             </a>
         </div>
         <ul class="nav-links">
           <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#servicos">Áreas</a></li>
+          <li><a href="#atendimento">Atendimento</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
         <button class="mobile-nav-toggle" aria-label="Abrir menu de navegação">
@@ -65,8 +93,8 @@
     <button class="mobile-nav-close" aria-label="Fechar menu de navegação">&times;</button>
     <ul>
         <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#servicos">Áreas</a></li>
+        <li><a href="#atendimento">Atendimento</a></li>
         <li><a href="#contato">Contato</a></li>
     </ul>
   </div>
@@ -75,17 +103,23 @@
   <section class="hero">
     <div class="container">
       <div class="hero-content">
-        <h1>Sua Aposentadoria com Segurança</h1>
-        <p class="tagline">Transformando sonhos em realidade</p>
-        <p class="description">Com mais de 10 anos de experiência, transformo a complexidade do Direito Previdenciário em segurança e tranquilidade para a sua aposentadoria.</p>
+        <h1>Direito Previdenciário e planejamento de aposentadoria</h1>
+        <p class="description">Orientação jurídica sobre histórico de contribuições, regras previdenciárias e alternativas aplicáveis à sua situação.</p>
         <div class="cta-buttons">
-          <a href="#contato" class="btn btn-primary email-link">
-            <i class="fas fa-calendar-check"></i>
-            Consulta Gratuita
+          <a href="#futuro" class="btn btn-primary" data-gaevent="path_futuro">
+            <i class="fas fa-chart-line"></i>
+            Quero entender meu futuro previdenciário
           </a>
-          <a href="https://wa.me/5511971146150" class="btn btn-primary" target="_blank">
-            <i class="fab fa-whatsapp"></i>
-            WhatsApp
+          <a href="#beneficio" class="btn btn-primary" data-gaevent="path_beneficio">
+            <i class="fas fa-file-signature"></i>
+            Quero entender meu benefício do INSS
+          </a>
+        </div>
+        <div class="hero-secondary">
+          <a href="#contato" class="btn-link-plain">Informações de atendimento</a>
+          <span class="hero-sep" aria-hidden="true">·</span>
+          <a href="https://wa.me/5511971146150?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento." class="btn-link-plain" target="_blank" rel="noopener" data-gaevent="click_whatsapp_hero">
+            <i class="fab fa-whatsapp"></i> WhatsApp
           </a>
         </div>
       </div>
@@ -95,205 +129,214 @@
   <!-- Seção Sobre -->
   <section class="section" id="sobre">
     <div class="container">
-      <h2 class="section-title">Quem é Paula Cesare?</h2>
-      <p class="section-subtitle">Advogada especializada em Direito Previdenciário, dedicada a transformar sua jornada para a aposentadoria em uma experiência tranquila e segura.</p>
-      
+      <h2 class="section-title">Quem é Paula Cesare</h2>
+      <p class="section-subtitle">Advogada com atuação em Direito Previdenciário, inscrita na OAB/SP sob o nº 442.837.</p>
+
       <div class="about-content">
         <div class="about-text">
-          <h3>Especialista em Direito Previdenciário</h3>
-          <p>Sou Paula Cesare de Oliveira, advogada com mais de 10 anos de experiência focada exclusivamente em Direito Previdenciário. Minha missão é simplificar o complexo mundo da previdência social para você.</p>
-          <p>Acredito que todos merecem uma aposentadoria digna e tranquila. Por isso, dedico minha carreira a ajudar pessoas como você a conquistarem seus direitos de forma segura, transparente e eficiente.</p>
-          
-          <div class="about-stats">
-            <div class="stat-item">
-              <span class="stat-number">10+</span>
-              <span class="stat-label">Anos de Experiência</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number">200+</span>
-              <span class="stat-label">Casos de Sucesso</span>
-            </div>
-          </div>
+          <h3>Direito Previdenciário</h3>
+          <p>Sou Paula Cesare de Oliveira, advogada com atuação em Direito Previdenciário. Meu trabalho é orientar sobre histórico de contribuições, regras previdenciárias vigentes, requisitos de cada benefício e alternativas aplicáveis à situação de cada pessoa.</p>
+          <p>O atendimento acontece de forma individualizada, com análise do CNIS e dos documentos previdenciários, explicação técnica em linguagem clara e indicação dos próximos passos cabíveis.</p>
         </div>
-        
+
         <div>
-            <img src="assets/pexels-august-de-richelieu-4427553.jpg" alt="Advogada Paula Cesare" class="about-image">
+            <!-- TODO Paula: substituir por foto real da advogada. Alt também precisa atualização. -->
+            <img src="assets/pexels-august-de-richelieu-4427553.jpg" alt="Imagem ilustrativa, a ser substituída por foto da advogada" class="about-image">
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Seção Serviços -->
+  <!-- Seção Áreas de Atuação -->
   <section class="section" id="servicos" style="background: var(--secondary);">
     <div class="container">
-      <h2 class="section-title">Como posso te ajudar?</h2>
-      <p class="section-subtitle">Ofereço serviços especializados para todas as suas necessidades previdenciárias. Explore cada área para saber mais.</p>
-      
+      <h2 class="section-title">Áreas de atuação</h2>
+      <p class="section-subtitle">Duas portas de entrada, dependendo do momento em que você está.</p>
+
+      <h3 class="path-title" id="futuro">Quero entender meu futuro previdenciário</h3>
+      <p class="path-subtitle">Planejamento, histórico de contribuições e regras aplicáveis antes de pedir benefício.</p>
+
       <div class="services-grid">
-        <!-- Card 1 -->
+        <!-- Card 1: Planejamento previdenciário (destaque) -->
         <div class="service-card" data-service="0">
           <div class="service-card-header">
-            <div class="service-icon"><i class="fas fa-birthday-cake"></i></div>
-            <h3>Aposentadoria por Idade</h3>
+            <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Planejamento previdenciário</h3>
           </div>
-          <p class="service-card-intro">Análise completa para identificar o melhor momento para solicitar sua aposentadoria, maximizando seus benefícios.</p>
+          <p class="service-card-intro">Análise do CNIS e do histórico de contribuições, avaliação das regras aplicáveis e das alternativas compatíveis com a sua situação.</p>
+          <button class="card-toggle-btn">Ver detalhes</button>
+        </div>
+      </div>
+
+      <h3 class="path-title" id="beneficio">Quero entender meu benefício do INSS</h3>
+      <p class="path-subtitle">Orientação sobre benefícios já requeridos ou em análise.</p>
+
+      <div class="services-grid">
+        <!-- Card 2: Aposentadorias -->
+        <div class="service-card" data-service="1">
+          <div class="service-card-header">
+            <div class="service-icon"><i class="fas fa-clock"></i></div>
+            <h3>Aposentadorias</h3>
+          </div>
+          <p class="service-card-intro">Aposentadoria por idade, por tempo de contribuição e regras de transição aplicáveis ao seu caso.</p>
           <button class="card-toggle-btn">Ver detalhes</button>
         </div>
 
-        <!-- Card 2 -->
-        <div class="service-card" data-service="1">
-            <div class="service-card-header">
-              <div class="service-icon"><i class="fas fa-clock"></i></div>
-              <h3>Aposentadoria por Tempo de Contribuição</h3>
-            </div>
-            <p class="service-card-intro">Verificação detalhada do seu tempo de contribuição e orientação sobre as regras de transição aplicáveis ao seu caso.</p>
-            <button class="card-toggle-btn">Ver detalhes</button>
-        </div>
-        
-        <!-- Card 3 -->
+        <!-- Card 3: Aposentadoria especial -->
         <div class="service-card" data-service="2">
-            <div class="service-card-header">
-              <div class="service-icon"><i class="fas fa-heart"></i></div>
-              <h3>Aposentadoria por Invalidez</h3>
-            </div>
-            <p class="service-card-intro">Assessoria completa para casos de aposentadoria por invalidez, incluindo perícias médicas e recursos administrativos.</p>
-            <button class="card-toggle-btn">Ver detalhes</button>
+          <div class="service-card-header">
+            <div class="service-icon"><i class="fas fa-helmet-safety"></i></div>
+            <h3>Aposentadoria especial</h3>
+          </div>
+          <p class="service-card-intro">Análise de exposição a agentes nocivos (insalubridade/periculosidade), com documentação técnica e enquadramento.</p>
+          <button class="card-toggle-btn">Ver detalhes</button>
         </div>
 
-        <!-- Card 4 -->
+        <!-- Card 4: Incapacidade -->
         <div class="service-card" data-service="3">
-            <div class="service-card-header">
-              <div class="service-icon"><i class="fas fa-medkit"></i></div>
-              <h3>Benefícios por Incapacidade</h3>
-            </div>
-            <p class="service-card-intro">Auxílio-doença, auxílio-acidente e outros benefícios por incapacidade com acompanhamento especializado.</p>
-            <button class="card-toggle-btn">Ver detalhes</button>
+          <div class="service-card-header">
+            <div class="service-icon"><i class="fas fa-medkit"></i></div>
+            <h3>Benefícios por incapacidade</h3>
+          </div>
+          <p class="service-card-intro">Auxílio por incapacidade temporária, aposentadoria por incapacidade permanente e auxílio-acidente, com orientação sobre documentação médica e perícia.</p>
+          <button class="card-toggle-btn">Ver detalhes</button>
         </div>
 
-        <!-- Card 5 -->
+        <!-- Card 5: BPC/LOAS -->
         <div class="service-card" data-service="4">
-            <div class="service-card-header">
-              <div class="service-icon"><i class="fas fa-search"></i></div>
-              <h3>Revisão de Benefícios</h3>
-            </div>
-            <p class="service-card-intro">Análise de benefícios já concedidos para identificar possíveis revisões e correções de valores.</p>
-            <button class="card-toggle-btn">Ver detalhes</button>
+          <div class="service-card-header">
+            <div class="service-icon"><i class="fas fa-hand-holding-heart"></i></div>
+            <h3>BPC/LOAS</h3>
+          </div>
+          <p class="service-card-intro">Benefício de Prestação Continuada para idoso ou pessoa com deficiência, com análise dos requisitos legais.</p>
+          <button class="card-toggle-btn">Ver detalhes</button>
         </div>
 
-        <!-- Card 6 -->
+        <!-- Card 6: Revisões -->
         <div class="service-card" data-service="5">
-            <div class="service-card-header">
-              <div class="service-icon"><i class="fas fa-chart-line"></i></div>
-              <h3>Consultoria Previdenciária</h3>
-            </div>
-            <p class="service-card-intro">Orientação personalizada para planejamento previdenciário e estratégias de contribuição.</p>
-            <button class="card-toggle-btn">Ver detalhes</button>
+          <div class="service-card-header">
+            <div class="service-icon"><i class="fas fa-search"></i></div>
+            <h3>Revisões</h3>
+          </div>
+          <p class="service-card-intro">Análise de benefício já concedido, verificação do cálculo e dos períodos considerados pelo INSS.</p>
+          <button class="card-toggle-btn">Ver detalhes</button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Seção Diferenciais -->
-  <section class="section" id="diferenciais">
+  <!-- Seção Como funciona o atendimento -->
+  <section class="section" id="atendimento">
     <div class="container">
-      <h2 class="section-title">Meus Diferenciais</h2>
-      <p class="section-subtitle">Por que centenas de pessoas escolheram meus serviços</p>
-      
+      <h2 class="section-title">Como funciona o atendimento</h2>
+      <p class="section-subtitle">Quatro etapas, sempre nessa ordem.</p>
+
       <div class="features-grid">
         <div class="feature-item">
           <div class="feature-icon">
-            <i class="fas fa-shield-alt"></i>
+            <i class="fas fa-comment"></i>
           </div>
-          <h4>Segurança Jurídica</h4>
-          <p>Seus direitos protegidos por uma profissional experiente e comprometida</p>
+          <h4>1. Primeiro contato</h4>
+          <p>Você entra em contato pelo WhatsApp, telefone ou formulário. Informações institucionais e agendamento.</p>
         </div>
-        
+
         <div class="feature-item">
           <div class="feature-icon">
-            <i class="fas fa-comments"></i>
+            <i class="fas fa-user-check"></i>
           </div>
-          <h4>Comunicação Clara</h4>
-          <p>Explico tudo de forma simples e transparente, sem juridiquês</p>
+          <h4>2. Consulta</h4>
+          <p>Conversa com a advogada para entender a situação, os documentos existentes e as expectativas.</p>
         </div>
-        
+
         <div class="feature-item">
           <div class="feature-icon">
-            <i class="fas fa-rocket"></i>
+            <i class="fas fa-chart-pie"></i>
           </div>
-          <h4>Agilidade</h4>
-          <p>Processos otimizados para que você receba seu benefício o mais rápido possível</p>
+          <h4>3. Análise individualizada</h4>
+          <p>Análise do CNIS, dos documentos previdenciários e das regras aplicáveis ao seu caso.</p>
         </div>
-        
+
         <div class="feature-item">
           <div class="feature-icon">
             <i class="fas fa-handshake"></i>
           </div>
-          <h4>Compromisso Total</h4>
-          <p>Dedicação completa ao seu caso, desde a primeira consulta até o resultado final</p>
+          <h4>4. Entrega e acompanhamento</h4>
+          <p>Entrega do parecer ou acompanhamento do procedimento, conforme o que foi contratado.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Seção Contato -->
-  <section class="section" id="contato">
+  <section class="section" id="contato" style="background: var(--secondary);">
     <div class="container">
-      <h2 class="section-title">Vamos conversar?</h2>
-      <p class="section-subtitle">Estou aqui para ajudar você a conquistar seus direitos previdenciários</p>
-      
+      <h2 class="section-title">Contato</h2>
+      <p class="section-subtitle">Canais de contato para informações de atendimento.</p>
+
       <div class="contact-content">
         <div class="contact-info">
-          <h3>Informações de Contato</h3>
-          
+          <h3>Informações de atendimento</h3>
+
           <div class="contact-item">
             <div class="contact-icon">
               <i class="fas fa-phone"></i>
             </div>
             <div class="contact-text">
               <h4>Telefone</h4>
-              <p><a href="tel:+5511971146150">(11) 97114-6150</a></p>
+              <p><a href="tel:+5511971146150" data-gaevent="click_phone">(11) 97114-6150</a></p>
             </div>
           </div>
-          
+
           <div class="contact-item">
             <div class="contact-icon">
               <i class="fab fa-whatsapp"></i>
             </div>
             <div class="contact-text">
               <h4>WhatsApp</h4>
-              <p><a href="https://wa.me/5511971146150" target="_blank">(11) 97114-6150</a></p>
+              <p><a href="https://wa.me/5511971146150?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento." target="_blank" rel="noopener" data-gaevent="click_whatsapp_contact">(11) 97114-6150</a></p>
             </div>
           </div>
-          
-          <div class="contact-item email-link">
+
+          <div class="contact-item">
             <div class="contact-icon">
               <i class="fas fa-envelope"></i>
             </div>
             <div class="contact-text">
               <h4>Email</h4>
-              <p>paulacesare@hotmail.com</p>
+              <!-- TODO Luan: configurar MX de paula@paulacesare.adv.br antes de publicar. Até lá, trocar para hotmail se necessário. -->
+              <p><a href="mailto:paula@paulacesare.adv.br">paula@paulacesare.adv.br</a></p>
             </div>
           </div>
-          
+
           <div class="contact-item">
             <div class="contact-icon">
               <i class="fas fa-clock"></i>
             </div>
             <div class="contact-text">
-              <h4>Horário de Atendimento</h4>
-              <p>Segunda a Sexta, das 9h às 18h</p>
+              <h4>Horário de atendimento</h4>
+              <p>Segunda a sexta, das 9h às 18h.</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-id-card"></i>
+            </div>
+            <div class="contact-text">
+              <h4>Identificação</h4>
+              <p>Paula Cesare de Oliveira, OAB/SP 442.837.</p>
             </div>
           </div>
         </div>
-        
+
         <div class="about-text">
-            <h3>Pronto para começar?</h3>
-            <p>Clique abaixo para agendar sua consulta gratuita ou me chame no WhatsApp. Estou pronta para te ajudar a garantir o seu futuro.</p>
+            <h3>Prefere formulário?</h3>
+            <p>Deixe nome e um canal de retorno. A resposta é feita no canal informado, apenas com informações de atendimento.</p>
             <div class="cta-buttons" style="justify-content: flex-start;">
-                <a class="btn btn-primary email-link">
-                  <i class="fas fa-calendar-check"></i>
-                  Agendar Consulta
-                </a>
+                <button type="button" class="btn btn-primary" id="openContactFormBtn">
+                  <i class="fas fa-paper-plane"></i>
+                  Enviar mensagem
+                </button>
               </div>
         </div>
       </div>
@@ -309,51 +352,63 @@
         </div>
         <ul class="footer-links">
           <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#servicos">Áreas</a></li>
+          <li><a href="#atendimento">Atendimento</a></li>
           <li><a href="#contato">Contato</a></li>
+          <li><a href="privacidade.html">Política de privacidade</a></li>
         </ul>
         <div class="footer-social">
-            <a href="https://wa.me/5511971146150" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-            <a href="mailto:paulacesare@hotmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://wa.me/5511971146150?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:paula@paulacesare.adv.br" aria-label="Email"><i class="fas fa-envelope"></i></a>
         </div>
         <div class="footer-copyright">
-          <p>&copy; 2025 Paula Cesare de Oliveira - OAB/SP: 442.837</p>
+          <p>Paula Cesare de Oliveira, OAB/SP 442.837. São Paulo, SP.</p>
         </div>
       </div>
     </div>
   </footer>
-  
+
   <!-- Modal de Contato -->
   <div class="modal-overlay" id="contactModal">
-    <div class="modal-content">
-        <button class="modal-close" id="modalCloseBtn">&times;</button>
-        <h3>Solicitar Consulta Gratuita</h3>
-        <p class="section-subtitle" style="margin-bottom: 2rem;">Preencha o formulário e retornarei o mais breve possível.</p>
-      <form id="contactForm">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+        <button class="modal-close" id="modalCloseBtn" aria-label="Fechar formulário">&times;</button>
+        <h3 id="contactModalTitle">Enviar mensagem</h3>
+        <p class="section-subtitle" style="margin-bottom: 2rem;">Deixe nome e um canal de retorno. A resposta é feita apenas com informações de atendimento.</p>
+      <form id="contactForm" novalidate>
         <div class="form-group">
-          <label for="name">Nome completo</label>
-          <input type="text" id="name" name="name" required>
+          <label for="name">Nome</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
         </div>
-        
+
         <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required>
+          <label for="contactChannel">Canal de retorno (telefone, WhatsApp ou e-mail)</label>
+          <input type="text" id="contactChannel" name="contactChannel" required autocomplete="tel">
         </div>
-        
+
         <div class="form-group">
-          <label for="phone">Telefone</label>
-          <input type="tel" id="phone" name="phone" required>
+          <label for="topic">Tema (opcional)</label>
+          <select id="topic" name="topic">
+            <option value="">Selecione (opcional)</option>
+            <option value="planejamento">Planejamento previdenciário</option>
+            <option value="aposentadorias">Aposentadorias</option>
+            <option value="especial">Aposentadoria especial</option>
+            <option value="incapacidade">Benefícios por incapacidade</option>
+            <option value="bpc">BPC/LOAS</option>
+            <option value="revisao">Revisão</option>
+            <option value="outro">Outro</option>
+          </select>
         </div>
-        
-        <div class="form-group">
-          <label for="message">Como posso te ajudar?</label>
-          <textarea id="message" name="message" rows="4" placeholder="Descreva brevemente sua situação ou dúvida" required></textarea>
+
+        <div class="form-group form-consent">
+          <label>
+            <input type="checkbox" id="consentLgpd" name="consentLgpd" required>
+            Li e concordo com a <a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a>. Esta mensagem traz apenas informações de atendimento, sem documentos, CPF, senhas ou dados de saúde.
+          </label>
         </div>
-        
+
         <button type="submit" class="btn btn-primary" style="width: 100%;">
           <i class="fas fa-paper-plane"></i>
-          Enviar Solicitação
+          Enviar
         </button>
       </form>
     </div>
@@ -363,45 +418,49 @@
   <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
     <i class="fas fa-arrow-up"></i>
   </button>
-  
+
   <!-- Chat Widget -->
-  <button class="chat-toggle" id="chatToggle" aria-label="Abrir chat">
+  <button class="chat-toggle" id="chatToggle" aria-label="Abrir assistente virtual de triagem">
     <i class="fas fa-comments"></i>
   </button>
-  <div class="chat-window" id="chatWindow">
+  <div class="chat-window" id="chatWindow" role="dialog" aria-modal="false" aria-labelledby="chatHeaderTitle">
     <div class="chat-header">
-      <h4><i class="fas fa-robot"></i> Assistente Paula Cesare</h4>
-      <button id="chatClose">&times;</button>
+      <h4 id="chatHeaderTitle"><i class="fas fa-robot"></i> Assistente virtual de triagem</h4>
+      <button id="chatClose" aria-label="Fechar assistente">&times;</button>
     </div>
-    <div class="chat-messages" id="chatMessages"></div>
+    <div class="chat-disclaimer">
+      Assistente automatizado. Não presta consulta jurídica, não emite parecer e não analisa caso concreto. Encaminha para atendimento com a Dra. Paula Cesare.
+    </div>
+    <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
     <div class="chat-input-area">
-      <input type="text" id="chatInput" placeholder="Digite sua dúvida..." autocomplete="off">
-      <button id="chatSend"><i class="fas fa-paper-plane"></i></button>
+      <label for="chatInput" class="sr-only">Mensagem</label>
+      <input type="text" id="chatInput" placeholder="Digite sua mensagem..." autocomplete="off">
+      <button id="chatSend" aria-label="Enviar mensagem"><i class="fas fa-paper-plane"></i></button>
     </div>
   </div>
 
   <!-- Toast Notification -->
-  <div class="toast" id="toast-notification">Mensagem enviada com sucesso!</div>
+  <div class="toast" id="toast-notification" role="status" aria-live="polite">Mensagem enviada.</div>
 
   <!-- Modal de Serviços em Tela Cheia -->
   <div class="service-modal-overlay" id="serviceModal">
-    <div class="service-modal-content">
+    <div class="service-modal-content" role="dialog" aria-modal="true" aria-labelledby="modalServiceTitle">
       <div class="service-modal-header">
         <div class="service-progress">
           <div class="service-progress-bar" id="serviceProgressBar"></div>
         </div>
-        <button class="service-modal-close" id="serviceModalClose">&times;</button>
+        <button class="service-modal-close" id="serviceModalClose" aria-label="Fechar">&times;</button>
         <div class="service-modal-title">
-          <div class="service-icon" id="modalServiceIcon"><i class="fas fa-birthday-cake"></i></div>
-          <span id="modalServiceTitle">Aposentadoria por Idade</span>
+          <div class="service-icon" id="modalServiceIcon"><i class="fas fa-chart-line"></i></div>
+          <span id="modalServiceTitle">Planejamento previdenciário</span>
         </div>
-        <div class="service-modal-subtitle" id="modalServiceSubtitle">Análise completa para identificar o melhor momento para solicitar sua aposentadoria</div>
+        <div class="service-modal-subtitle" id="modalServiceSubtitle">Análise do CNIS e do histórico de contribuições.</div>
       </div>
-      
+
       <div class="service-modal-body" id="modalServiceBody">
-        <!-- Conteúdo será inserido dinamicamente -->
+        <!-- Conteúdo inserido pelo script.js via DOM seguro -->
       </div>
-      
+
       <div class="service-modal-footer">
         <button class="service-nav-btn" id="prevServiceBtn" disabled>
           <i class="fas fa-chevron-left"></i>
@@ -415,6 +474,15 @@
       </div>
     </div>
   </div>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FX9KEN9D47"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FX9KEN9D47', { anonymize_ip: true });
+  </script>
 
   <script src="script.js"></script>
 </body>
